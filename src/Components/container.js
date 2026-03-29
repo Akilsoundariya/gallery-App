@@ -9,10 +9,10 @@ import eght from "../assets//images/p8.jpg"
 
 function Container(){
     return(
-        <div class="container">
-        <h1 class="titlebar">Baby images</h1>
+        <div className="container">
+        <h1 className="titlebar">Baby images</h1>
        
-        <div class="container-images">
+        <div className="container-images">
         <img src={one} alt="baby pic" height="200px" width="200px"></img>
         <img src={two} alt="baby pic" height="200px" width="200px"></img>
         <img src={three} alt="baby pic" height="200px" width="200px"></img>
@@ -25,6 +25,7 @@ function Container(){
     </div>
 
     )
+    
 }
 
 export default Container

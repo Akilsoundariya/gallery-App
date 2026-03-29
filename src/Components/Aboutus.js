@@ -1,8 +1,8 @@
 function Aboutus()
 {
     return(
-         <section class="about">
-  <div class="about-container">
+         <section className="about">
+  <div className="about-container">
     <h2>About Us</h2>
     <p>
       Our Gallery App is designed to help you capture, organize, and relive your
